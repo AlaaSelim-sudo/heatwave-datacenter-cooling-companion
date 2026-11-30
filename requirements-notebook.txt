@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional browser interface for the learning notebook.
+jupyterlab==4.6.6

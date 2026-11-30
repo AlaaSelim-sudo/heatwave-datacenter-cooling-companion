@@ -1,0 +1,3 @@
+# Read and recalculate the paper's saved results.
+numpy==2.3.5
+pandas==3.0.1

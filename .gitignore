@@ -1,0 +1,8 @@
+.venv/
+.study/
+.downloads/
+outputs/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.part
