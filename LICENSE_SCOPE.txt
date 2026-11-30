@@ -1,0 +1,32 @@
+The authors authorized the MIT License for their original study code on
+2026-11-29. This includes original Python analysis and orchestration, original
+Modelica additions, and original manuscript table/figure-generation software.
+
+This permission does not relicense third-party material. In particular:
+* Buildings-derived code retains the complete Buildings14 BSD-style license,
+  notices, disclaimer, and added enhancement paragraph already present in the
+  source. That upstream notice also applies when distributing derived binaries.
+* The Modelica Standard Library, OpenModelica runtime, SUNDIALS, and other
+  dependencies retain their own terms. An MIT header is not a replacement.
+* Manufacturer catalogs, page images, logos, reproduced source layouts, and
+  third-party literature are excluded from the clean public export. Their
+  authors/publishers retain copyright. Exact retrieval URLs, hashes and extraction
+  software are provided; local retrieval is separate from redistribution.
+* Weather and market data retain their source-specific conditions. Open-Meteo
+  API data are CC-BY4.0; credit Open-Meteo and the underlying ERA5/Copernicus
+  producer and describe transformations. NOAA data are credited as government
+  data, not claimed as author-owned. ERCOT raw-data compilations and analyses
+  are permitted by its website terms; its logos are not used.
+* No blanket MIT or other new license is asserted over third-party data,
+  manuscript publication rights, figures reproduced from others, or vendor
+  material. Study-generated numerical outputs and original plots are identified
+  separately from source observations; no third-party permission is invented.
+
+Public access and licensing are separate. The authors' existing repository is
+private. A prepared local export is not a public repository, DOI, or archive.
+Only describe public availability after the authors actually release the clean
+artifact and its unauthenticated access has been checked.
+
+Use a new, history-free repository from the clean export. Replacing files on the
+existing private branch does not remove earlier catalog PDFs, paths or logs from
+its Git history. This preparation does not change visibility or publish anything.
