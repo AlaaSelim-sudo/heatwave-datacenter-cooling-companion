@@ -1,10 +1,10 @@
 """Download or verify the complete study release; never execute its contents."""
 from pathlib import Path
 import argparse, hashlib, json, os, urllib.request, zipfile
-VERSION = 'rigor-v1-proofread-v3'
-ASSET_NAME = 'heatwave_cooling_proofread_v3_public.zip'
-ASSET_URL = 'https://github.com/AlaaSelim-sudo/heatwave-datacenter-cooling-companion/releases/download/rigor-v1-proofread-v3/heatwave_cooling_proofread_v3_public.zip'
-EXPECTED_SHA256 = 'ec590a76f9502b04bffae87fa26dc6ad09134e811f04baa8830d7bdab9aa4a92'
+VERSION = 'rigor-v1-polish-v4'
+ASSET_NAME = 'heatwave_cooling_polish_v4_public.zip'
+ASSET_URL = 'https://github.com/AlaaSelim-sudo/heatwave-datacenter-cooling-companion/releases/download/rigor-v1-polish-v4/heatwave_cooling_polish_v4_public.zip'
+EXPECTED_SHA256 = 'a8397fff025fc63de74f130990f37301d774c8db2e06a0ed8c7483dca882e72d'
 
 def sha_file(path):
     h = hashlib.sha256()
